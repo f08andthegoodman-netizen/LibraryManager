@@ -18,13 +18,13 @@ Personal Library Manager is a Java Swing desktop application for organizing and 
 3. Open `src/com/library/Main.java`.
 4. Click the green **Run** to launch the GUI window.
 
-## Screenshots & Architecture
+## Screenshots & Diagrams
 
 ### Application Screenshot
-![Personal Library Manager Screenshot](docs/screenshot.png)
+![Personal Library Manager Screenshot](screenshot.png)
 
 ### UML Class Diagram
-![UML Class Diagram](docs/uml.png)
+![UML Class Diagram](uml.png)
 
 ## Reflection
 Working on the Personal Library Manager helped me see how putting everything into separate classes makes a GUI app less messy to work on. The hardest part for me was keeping the buttons, form inputs, and table in sync—especially switching between adding and editing items, checking that numbers like the year were valid, and updating the table after searching or borrowing/returning without getting confused about which row was picked.
